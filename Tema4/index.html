@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator MVC</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <p class="app-title">Calculator MVC</p>
+  <div class="calculator" role="application" aria-label="Calculator">
+
+    <div class="screen" aria-live="polite">
+      <div class="expression" id="expression" aria-label="Expresie">&nbsp;</div>
+      <div class="display" id="display" aria-label="Rezultat">0</div>
+    </div>
+
+    <div class="buttons">
+
+      <button class="btn btn-ac"  data-action="reset"        aria-label="All Clear">AC</button>
+      <button class="btn btn-fn"  data-action="toggle-sign"  aria-label="Schimba semn">+/−</button>
+      <button class="btn btn-fn"  data-action="backspace"    aria-label="Sterge">⌫</button>
+      <button class="btn btn-op"  data-op="/"                aria-label="Impartire">÷</button>
+
+      <button class="btn btn-digit" data-digit="7" aria-label="7">7</button>
+      <button class="btn btn-digit" data-digit="8" aria-label="8">8</button>
+      <button class="btn btn-digit" data-digit="9" aria-label="9">9</button>
+      <button class="btn btn-op"   data-op="*"    aria-label="Inmultire">×</button>
+
+      <button class="btn btn-digit" data-digit="4" aria-label="4">4</button>
+      <button class="btn btn-digit" data-digit="5" aria-label="5">5</button>
+      <button class="btn btn-digit" data-digit="6" aria-label="6">6</button>
+      <button class="btn btn-op"   data-op="-"    aria-label="Scadere">−</button>
+
+      <button class="btn btn-digit" data-digit="1" aria-label="1">1</button>
+      <button class="btn btn-digit" data-digit="2" aria-label="2">2</button>
+      <button class="btn btn-digit" data-digit="3" aria-label="3">3</button>
+      <button class="btn btn-op"   data-op="+"    aria-label="Adunare">+</button>
+
+      <button class="btn btn-digit" data-digit="0"       aria-label="0"         style="grid-column: span 2;">0</button>
+      <button class="btn btn-fn"    data-action="decimal" aria-label="Punct zecimal">.</button>
+      <button class="btn btn-eq"    data-action="evaluate" aria-label="Egal">=</button>
+
+    </div>
+
+    <p class="keyboard-hint">Suporta input de la tastatura</p>
+  </div>
+  <script src="model.js"></script>
+  <script src="view.js"></script>
+  <script src="controller.js"></script>
+
+</body>
+</html>
